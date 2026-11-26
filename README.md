@@ -27,7 +27,7 @@ An overview of API security, common vulnerabilities, potential risks and recomme
 A beginner-friendly explanation of file-based and fileless ransomware, their techniques, key differences, attack stages and prevention methods.
 
 - [Read on DEV.to](https://dev.to/sanita_salomon_ccb2d01adc/understanding-the-owasp-top-10-a-beginners-guide-3b5k)
-- [View Markdown File](articles/file-based-vs-fileless-ransomware.md)
+- [View Markdown File](https://github.com/Sanita-284/technical-writing-portfolio/blob/main/articles/file-based-vs-fileless-ransomware.md)
 
 ## Skills and Tools
 
