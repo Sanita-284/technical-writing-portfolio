@@ -1,1 +1,59 @@
-# technical-writing-portfolio
+# Technical Writing Portfolio
+
+Welcome to my Technical Writing Portfolio!
+
+I am a Computer Science student with an interest in technical writing, technology research, software documentation and cybersecurity. I enjoy exploring technical concepts and explaining them in a clear, structured and beginner-friendly way.
+
+This repository contains my technical writing samples, focusing on simplifying complex technical topics and making them accessible to readers.
+
+## Published Articles
+
+### 1. Understanding the OWASP Top 10: A Beginner's Guide
+
+An introductory guide to the OWASP Top 10, explaining common web application security risks and why they matter.
+
+- [Read on DEV.to](PASTE_ARTICLE_1_DEV_LINK)
+- [View Markdown File](articles/understanding-owasp-top-10.md)
+
+### 2. API Security Explained: Common Vulnerabilities and Prevention
+
+An overview of API security, common vulnerabilities, potential risks and recommended prevention methods.
+
+- [Read on DEV.to](PASTE_ARTICLE_2_DEV_LINK)
+- [View Markdown File](articles/api-security-explained.md)
+
+### 3. File-Based vs Fileless Ransomware: Understanding the Differences
+
+A beginner-friendly explanation of file-based and fileless ransomware, their techniques, key differences, attack stages and prevention methods.
+
+- [Read on DEV.to](PASTE_ARTICLE_3_DEV_LINK)
+- [View Markdown File](articles/file-based-vs-fileless-ransomware.md)
+
+## Skills and Tools
+
+- Technical Writing and Research
+- Markdown
+- Git and GitHub
+- Google Docs and Microsoft Word
+- Notion
+- Draw.io
+- Visual Studio Code
+- Canva
+- Grammarly
+
+## Areas of Interest
+
+- Technical Content Writing
+- Software and Technology
+- Cybersecurity
+- Technical Documentation
+- API Documentation
+- Research and Knowledge Sharing
+
+## Connect With Me
+
+- **LinkedIn:** https://www.linkedin.com/in/sanitas34/
+- **GitHub:** https://github.com/Sanita-284
+- **DEV.to:** ADD_YOUR_DEV_TO_PROFILE_LINK
+
+Thank you for visiting my portfolio!
