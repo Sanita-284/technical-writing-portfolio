@@ -2,111 +2,76 @@
 
 ## Introduction
 
-Web applications have become an essential part of our everyday lives. From online banking and shopping to education and healthcare, millions of people rely on web applications to access services and share information. However, these applications can contain security weaknesses that attackers may exploit to access sensitive information, manipulate data or disrupt services.
+Web applications are an essential part of our daily lives. We use them for online banking, shopping, communication, education, and many other activities. However, as technology continues to grow, web applications also face increasing security threats.
 
-Web application security focuses on protecting these applications from such threats. As the use of web applications continues to grow, building and maintaining secure software has become increasingly important.
+Cybercriminals may exploit weaknesses in applications to steal sensitive information, gain unauthorized access, or disrupt services. Understanding these security risks is important for developers, cybersecurity professionals, and anyone interested in application security.
 
-The OWASP Top 10:2025 is a valuable resource that helps developers and security professionals understand some of the most critical security risks affecting web applications.
+The **OWASP Top 10** is a widely recognized awareness document that highlights some of the most critical security risks affecting web applications. It helps developers and security teams understand common vulnerabilities and take steps to prevent them.
 
 ## What Is OWASP?
 
-OWASP stands for Open Worldwide Application Security Project. It is an open community supported by a nonprofit foundation that focuses on improving software security.
+**OWASP (Open Worldwide Application Security Project)** is a nonprofit organization that works to improve software security. It provides free resources, tools, and documentation to help developers and security professionals build more secure applications.
 
-OWASP provides freely available security tools, research, documentation, standards, educational resources and training opportunities. These resources help individuals and organisations understand security weaknesses and develop applications that users can trust.
-
-Its resources are useful to a wide range of people, including software developers, security researchers, penetration testers, students and organisations. By encouraging collaboration and knowledge sharing, OWASP aims to make application security more accessible to everyone.
+One of its best-known projects is the **OWASP Top 10**, which identifies major web application security risks and provides guidance on understanding and addressing them.
 
 ## What Is the OWASP Top 10?
 
-The OWASP Top 10 is a standard awareness document that highlights ten major categories of security risks affecting web applications. It provides developers and security professionals with an introduction to important application security weaknesses and helps them understand areas that require attention.
+The OWASP Top 10 is a list of ten major categories of web application security risks. It helps developers recognize common weaknesses that attackers may exploit.
 
-The document is developed using application security data and feedback from security professionals and the wider community. This combination helps identify risks that may not always be fully represented in available testing data.
+The list is updated periodically to reflect changes in application security threats and risks. The 2025 edition includes ten categories covering areas such as access control, software supply chains, authentication, and security configuration.
 
-The OWASP Top 10 is useful as a starting point for learning about application security, improving secure coding practices and planning security testing. The latest released edition is OWASP Top 10:2025.
+## The OWASP Top 10:2025 Explained
+
+Below are the ten security risk categories included in the OWASP Top 10:2025, along with simple explanations and examples.
+
+| No. | Security Risk | Explanation | Example |
+|---|---|---|---|
+| A01 | Broken Access Control | Occurs when users can access information or perform actions they are not authorized to access. | A user changes an account ID in a URL and views another user's private information. |
+| A02 | Security Misconfiguration | Happens when an application or server is configured insecurely, leaving weaknesses that attackers can exploit. | An application uses default passwords or exposes debugging information publicly. |
+| A03 | Software Supply Chain Failures | Occurs when weaknesses or compromises in third-party software, dependencies, or development processes affect an application. | An application uses a trusted software package that has been compromised and contains malicious code. |
+| A04 | Cryptographic Failures | Occurs when sensitive information is not properly protected using cryptographic techniques. | An application stores user passwords in plain text instead of securely hashing them. |
+| A05 | Injection | Happens when untrusted input is interpreted as a command or query by an application. | An attacker enters malicious SQL code into a login form to access database information. |
+| A06 | Insecure Design | Refers to security weaknesses caused by flaws in an application's design or business logic. | A payment application does not include proper transaction limits or verification checks. |
+| A07 | Authentication Failures | Occur when an application does not properly verify the identity of users. | A login page allows unlimited password attempts, making brute-force attacks easier. |
+| A08 | Software or Data Integrity Failures | Occur when software, updates, or important data are not properly verified to ensure they have not been modified or tampered with. | An application installs an update without verifying its digital signature. |
+| A09 | Security Logging and Alerting Failures | Happen when important security events are not properly recorded or suspicious activities do not generate alerts. | Multiple failed login attempts occur, but the security team receives no alert. |
+| A10 | Mishandling of Exceptional Conditions | Occurs when an application does not securely handle errors, unexpected situations, or unusual operating conditions. | A database error message reveals internal system details that attackers could use. |
+
+These categories help developers understand different types of security weaknesses and why they matter. Identifying these risks early can help prevent attacks and improve application security.
 
 ## Why Is the OWASP Top 10 Important?
 
-The OWASP Top 10 helps developers recognise important security risks and understand why they should be addressed during software development.
+The OWASP Top 10 is useful because it provides a starting point for understanding web application security. It helps developers and security professionals focus on common and important security risks.
 
-Without proper security awareness, developers may unintentionally introduce weaknesses into applications. Identifying these problems early can reduce the effort and cost involved in fixing them later.
+Some key benefits include:
 
-The document also helps security teams prioritise awareness, training and application testing. It provides a common reference for discussing security risks and encourages organisations to make security an ongoing part of software development rather than treating it as a one-time activity.
-
-## Understanding the Ten OWASP Top 10:2025 Categories
-
-### A01: Broken Access Control
-
-Broken Access Control occurs when an application does not properly restrict what users are allowed to access or do. For example, a user might change an account ID in a URL from `/account/101` to `/account/102` and gain access to another user's account information.
-
-If access permissions are not properly enforced, attackers may view, modify or delete data they are not authorised to access.
-
-### A02: Security Misconfiguration
-
-Security Misconfiguration happens when an application or its supporting systems are not configured securely. This may include using default login credentials, enabling unnecessary services or leaving debugging features active in a production environment.
-
-Such weaknesses can expose sensitive information and create opportunities for attackers to gain unauthorised access.
-
-### A03: Software Supply Chain Failures
-
-Software Supply Chain Failures involve security risks in the components and processes used to develop, build and distribute software. Modern applications often depend on third-party libraries, packages and development tools.
-
-If an attacker compromises a trusted package or part of the software distribution process, malicious code may enter an application through an otherwise trusted source.
-
-### A04: Cryptographic Failures
-
-Cryptographic Failures occur when sensitive information is not adequately protected through appropriate cryptographic methods. For example, transmitting sensitive information over an unencrypted connection may allow attackers to intercept it.
-
-Similarly, storing passwords in plain text instead of using secure password-hashing methods can expose user accounts if a database is compromised.
-
-### A05: Injection
-
-Injection vulnerabilities occur when an application processes untrusted input as part of a command or query. SQL injection is a common example.
-
-For instance, an attacker may enter specially crafted SQL statements into a login form. If the application does not properly handle the input, the attacker may manipulate database queries and access or modify information without permission.
-
-### A06: Insecure Design
-
-Insecure Design refers to weaknesses in an application's design or business logic that can create security risks, even when the code is implemented correctly.
-
-For example, an online payment application that does not include transaction limits or appropriate verification checks may allow attackers to abuse its payment process. Secure design requires identifying potential threats and considering security requirements before development begins.
-
-### A07: Authentication Failures
-
-Authentication Failures occur when an application does not properly verify the identity of users. Weak authentication mechanisms can make it easier for attackers to gain access to user accounts.
-
-For example, an application that allows unlimited login attempts may be vulnerable to brute-force attacks, in which attackers repeatedly try different passwords until they find the correct one.
-
-### A08: Software or Data Integrity Failures
-
-Software or Data Integrity Failures occur when an application does not properly verify the integrity or authenticity of software updates, code or important data.
-
-For example, installing a software update without checking its digital signature or verifying that it comes from a trusted source may allow a malicious update to be installed. This can compromise the application and its users.
-
-### A09: Security Logging and Alerting Failures
-
-Security Logging and Alerting Failures happen when applications do not properly record important security events or generate alerts when suspicious activities occur.
-
-For example, if an application records repeated failed login attempts but does not notify the security team, a potential attack may go unnoticed. Proper logging and alerting help organisations detect suspicious behaviour and respond to security incidents.
-
-### A10: Mishandling of Exceptional Conditions
-
-Mishandling of Exceptional Conditions occurs when an application does not handle unexpected situations or errors securely.
-
-For example, an application might display detailed database error messages to users, exposing internal system information. In another situation, a security check might fail, but the application may continue processing the request instead of stopping it safely.
-
-Proper error handling helps prevent information disclosure, unexpected behaviour and security bypasses.
+- **Improves security awareness:** Helps developers understand common web application vulnerabilities.
+- **Supports secure development:** Encourages developers to consider security throughout the software development process.
+- **Helps identify vulnerabilities:** Provides a useful reference when reviewing and testing applications.
+- **Reduces security risks:** Encourages organizations to address weaknesses before attackers can exploit them.
+- **Supports cybersecurity learning:** Gives beginners a structured way to learn about web application security.
 
 ## How Can Developers Use the OWASP Top 10?
 
-Developers can use the OWASP Top 10 as a starting point for understanding and addressing application security risks.
+Developers can use the OWASP Top 10 as a reference when designing, developing, testing, and maintaining web applications.
 
-During the design and development stages, they can refer to the categories to identify potential weaknesses and adopt appropriate secure coding practices. Security teams can also use the document as a starting point when planning application security assessments and testing activities.
+Some practical steps include:
 
-Additionally, organisations can use it to improve employee security awareness and encourage regular reviews of their applications. Since security threats continue to evolve, application security should be treated as an ongoing process rather than a one-time task.
+1. **Validate user input:** Check and validate data received from users to reduce injection risks.
+2. **Implement access controls:** Ensure users can access only the information and features they are authorized to use.
+3. **Secure authentication:** Use strong authentication practices and protect user accounts.
+4. **Protect sensitive information:** Apply appropriate encryption and secure password-storage methods.
+5. **Configure applications securely:** Remove unnecessary services, change default credentials, and avoid exposing sensitive configuration details.
+6. **Monitor application activity:** Maintain security logs and configure alerts for suspicious activities.
+7. **Test applications regularly:** Use security testing tools and code reviews to identify weaknesses.
 
 ## Conclusion
 
-The OWASP Top 10:2025 is a useful awareness resource for anyone involved in developing, testing or maintaining web applications. It introduces important security risks and provides a common starting point for understanding application security. Whether you are a student learning about cybersecurity, a developer building software or a security professional assessing applications, understanding these categories can help you make more informed security decisions. Building secure applications requires continuous learning, testing and improvement.
+The OWASP Top 10 is an important resource for understanding common web application security risks. It helps developers and cybersecurity professionals recognize vulnerabilities and learn how to reduce them.
+
+For beginners, learning these ten categories provides a strong foundation in web application security. Understanding how vulnerabilities occur and how they can be prevented is an important step toward building safer and more reliable applications.
+
+As web technologies continue to evolve, staying informed about application security risks is essential for anyone working in software development or cybersecurity.
 
 ## Reference
 
