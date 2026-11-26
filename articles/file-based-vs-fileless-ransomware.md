@@ -1,4 +1,5 @@
-#File-Based vs Fileless Ransomware: Understanding the Differences
+# File-Based vs Fileless Ransomware: Understanding the Differences
+
 ## 1. Introduction
 
 Imagine arriving at work, turning on your computer, and discovering that you can no longer open any of your files. A message appears on the screen demanding money in exchange for restoring access. This is a common example of a ransomware attack. Ransomware is a type of malicious software that prevents users from accessing their data or systems, often by encrypting files.
