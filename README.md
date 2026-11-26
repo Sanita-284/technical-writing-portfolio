@@ -13,7 +13,7 @@ This repository contains my technical writing samples, focusing on simplifying c
 An introductory guide to the OWASP Top 10, explaining common web application security risks and why they matter.
 
 - [Read on DEV.to](https://dev.to/sanita_salomon_ccb2d01adc/understanding-the-owasp-top-10-a-beginners-guide-3b5k)
-- [View Markdown File](articles/understanding-owasp-top-10.md)
+- [View Markdown File](https://github.com/Sanita-284/technical-writing-portfolio/blob/main/articles/understanding-owasp-top-10.md)
 
 ### 2. API Security Explained: Common Vulnerabilities and Prevention
 
