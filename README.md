@@ -12,21 +12,21 @@ This repository contains my technical writing samples, focusing on simplifying c
 
 An introductory guide to the OWASP Top 10, explaining common web application security risks and why they matter.
 
-- [Read on DEV.to](PASTE_ARTICLE_1_DEV_LINK)
+- [Read on DEV.to](https://dev.to/sanita_salomon_ccb2d01adc/understanding-the-owasp-top-10-a-beginners-guide-3b5k)
 - [View Markdown File](articles/understanding-owasp-top-10.md)
 
 ### 2. API Security Explained: Common Vulnerabilities and Prevention
 
 An overview of API security, common vulnerabilities, potential risks and recommended prevention methods.
 
-- [Read on DEV.to](PASTE_ARTICLE_2_DEV_LINK)
+- [Read on DEV.to](https://dev.to/sanita_salomon_ccb2d01adc/api-security-explained-common-vulnerabilities-and-prevention-j8l)
 - [View Markdown File](articles/api-security-explained.md)
 
 ### 3. File-Based vs Fileless Ransomware: Understanding the Differences
 
 A beginner-friendly explanation of file-based and fileless ransomware, their techniques, key differences, attack stages and prevention methods.
 
-- [Read on DEV.to](PASTE_ARTICLE_3_DEV_LINK)
+- [Read on DEV.to](https://dev.to/sanita_salomon_ccb2d01adc/understanding-the-owasp-top-10-a-beginners-guide-3b5k)
 - [View Markdown File](articles/file-based-vs-fileless-ransomware.md)
 
 ## Skills and Tools
