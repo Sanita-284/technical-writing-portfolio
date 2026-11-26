@@ -2,9 +2,9 @@
 
 Welcome to my Technical Writing Portfolio!
 
-I am a Computer Science student with an interest in technical writing, technology research, software documentation and cybersecurity. I enjoy exploring technical concepts and explaining them in a clear, structured and beginner-friendly way.
+I am a Computer Science Engineering student specializing in Cybersecurity, with an interest in technical writing, technology research, software documentation and cybersecurity. I enjoy exploring technical concepts and explaining them in a clear, structured and beginner-friendly way.
 
-This repository contains my technical writing samples, focusing on simplifying complex technical topics and making them accessible to readers.
+This repository contains my technical writing samples, focusing on simplifying complex technical topics and making technical information accessible to readers.
 
 ## Published Articles
 
@@ -31,24 +31,61 @@ A beginner-friendly explanation of file-based and fileless ransomware, their tec
 
 ## Skills and Tools
 
-- Technical Writing and Research
+### Technical Writing and Documentation
+- Technical Writing and Content Development
+- Technical Research and Information Gathering
+- Beginner-Friendly Technical Explanations
+- Technical Report Writing
 - Markdown
-- Git and GitHub
-- Google Docs and Microsoft Word
+- GitHub Documentation
+
+### Documentation and Productivity Tools
+- Google Docs
+- Microsoft Word
 - Notion
 - Draw.io
-- Visual Studio Code
+- Visual Studio Code (VS Code)
+
+### Content and Editing Tools
 - Canva
 - Grammarly
 
+### Version Control
+- Git
+- GitHub
+
+### SEO and Content Learning
+- Ahrefs Academy – SEO Basics
+- Google SEO Starter Guide
+- Google Technical Writing Course – Revision and Learning
+
+### Programming and Cybersecurity
+- Python, Java and SQL
+- Web Application and API Security
+- Vulnerability Assessment
+- Malware Analysis and Memory Forensics
+- Nmap, Burp Suite, Metasploit and Wireshark
+- OWASP ZAP and Postman
+- Volatility and Autopsy
+
+## Certifications
+
+- Certified Ethical Hacker (CEH) v13 – Exam Passed
+- Cyber Security Fundamentals – IBM
+- Introduction to Computer and Operating Systems Security – Microsoft
+- Laravel Additional Security – Infosec
+- Cyber Security Internship Certificate – Future Interns
+
 ## Areas of Interest
 
+- Technical Writing
 - Technical Content Writing
-- Software and Technology
-- Cybersecurity
-- Technical Documentation
+- Software and Technology Documentation
+- Cybersecurity Technical Writing
 - API Documentation
-- Research and Knowledge Sharing
+- Developer Documentation
+- Technical Research and Knowledge Sharing
+- SEO and Technology Content
 
 ## Connect With Me
 
