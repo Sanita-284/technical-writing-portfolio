@@ -54,6 +54,6 @@ A beginner-friendly explanation of file-based and fileless ransomware, their tec
 
 - **LinkedIn:** https://www.linkedin.com/in/sanitas34/
 - **GitHub:** https://github.com/Sanita-284
-- **DEV.to:** ADD_YOUR_DEV_TO_PROFILE_LINK
+- **DEV.to:** https://dev.to/sanita_salomon_ccb2d01adc
 
 Thank you for visiting my portfolio!
